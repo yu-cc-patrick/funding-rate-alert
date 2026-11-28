@@ -753,7 +753,7 @@
   },
   "CFGUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "CFXUSDT": {
     "extreme": false,
@@ -1445,7 +1445,7 @@
   },
   "HAEDALUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "HANAUSDT": {
     "extreme": false,

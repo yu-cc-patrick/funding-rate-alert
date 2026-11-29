@@ -544,7 +544,7 @@
     "high": false
   },
   "BIGTIMEUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "BILLUSDT": {

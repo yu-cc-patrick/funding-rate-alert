@@ -728,7 +728,7 @@
     "high": false
   },
   "CCJUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "CCUSDT": {
@@ -1176,8 +1176,8 @@
     "high": false
   },
   "EULUSDT": {
-    "extreme": false,
-    "high": false
+    "extreme": true,
+    "high": true
   },
   "EVAAUSDT": {
     "extreme": false,
@@ -2792,7 +2792,7 @@
     "high": false
   },
   "SKHYUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "SKLUSDT": {
@@ -2992,7 +2992,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "STRKUSDT": {

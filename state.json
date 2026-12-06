@@ -53,7 +53,7 @@
   },
   "1000XECUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "1000XUSDT": {
     "extreme": false,
@@ -351,6 +351,10 @@
     "extreme": false,
     "high": false
   },
+  "ASEUSDT": {
+    "extreme": false,
+    "high": false
+  },
   "ASMLUSDT": {
     "extreme": false,
     "high": false
@@ -544,7 +548,7 @@
     "high": false
   },
   "BIGTIMEUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "BILLUSDT": {
@@ -572,7 +576,7 @@
     "high": false
   },
   "BLURUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "BLZUSDT": {
@@ -676,7 +680,7 @@
     "high": false
   },
   "BULLAUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "BUSDT": {
@@ -1180,7 +1184,7 @@
     "high": false
   },
   "EVAAUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "EWJUSDT": {
@@ -1280,6 +1284,10 @@
     "high": false
   },
   "FORTHUSDT": {
+    "extreme": false,
+    "high": false
+  },
+  "FOXCONNUSDT": {
     "extreme": false,
     "high": false
   },
@@ -1572,7 +1580,7 @@
     "high": false
   },
   "IBKRUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "IBMUSDT": {
@@ -1784,7 +1792,7 @@
     "high": false
   },
   "KOUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "KSMUSDT": {
@@ -1952,7 +1960,7 @@
     "high": false
   },
   "MCDUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "MDBUSDT": {
@@ -1960,6 +1968,10 @@
     "high": false
   },
   "MDTUSDT": {
+    "extreme": false,
+    "high": false
+  },
+  "MEDIATEKUSDT": {
     "extreme": false,
     "high": false
   },
@@ -1984,7 +1996,7 @@
     "high": false
   },
   "MEMEUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "MERLUSDT": {
@@ -2004,7 +2016,7 @@
     "high": false
   },
   "MEUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "MEWUSDT": {
@@ -2192,7 +2204,7 @@
     "high": false
   },
   "NKEUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "NKNUSDT": {
@@ -2992,7 +3004,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "STRKUSDT": {
@@ -3312,7 +3324,7 @@
     "high": false
   },
   "VANAUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "VANRYUSDT": {
@@ -3400,7 +3412,7 @@
     "high": false
   },
   "WENUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "WETUSDT": {

@@ -53,7 +53,7 @@
   },
   "1000XECUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "1000XUSDT": {
     "extreme": false,
@@ -267,6 +267,10 @@
     "extreme": false,
     "high": false
   },
+  "ANDDUSDT": {
+    "extreme": false,
+    "high": false
+  },
   "ANETUSDT": {
     "extreme": false,
     "high": false
@@ -284,6 +288,10 @@
     "high": false
   },
   "ANTUSDT": {
+    "extreme": false,
+    "high": false
+  },
+  "ANUUUSDT": {
     "extreme": false,
     "high": false
   },
@@ -680,7 +688,7 @@
     "high": false
   },
   "BULLAUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "BUSDT": {
@@ -955,6 +963,10 @@
     "extreme": false,
     "high": false
   },
+  "DAMDUSDT": {
+    "extreme": false,
+    "high": false
+  },
   "DAMUSDT": {
     "extreme": false,
     "high": false
@@ -1184,7 +1196,7 @@
     "high": false
   },
   "EVAAUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EWJUSDT": {
@@ -1660,7 +1672,7 @@
     "high": false
   },
   "IOTXUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "IOUSDT": {
@@ -2248,6 +2260,10 @@
     "high": false
   },
   "NVDLUSDT": {
+    "extreme": false,
+    "high": false
+  },
+  "NVDUSDT": {
     "extreme": false,
     "high": false
   },
@@ -3576,7 +3592,7 @@
     "high": false
   },
   "ZETAUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "ZHIPUUSDT": {

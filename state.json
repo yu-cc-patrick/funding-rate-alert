@@ -684,7 +684,7 @@
     "high": false
   },
   "BTWUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "BULLAUSDT": {
@@ -1192,7 +1192,7 @@
     "high": false
   },
   "EULUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EVAAUSDT": {
@@ -2008,7 +2008,7 @@
     "high": false
   },
   "MEMEUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "MERLUSDT": {
@@ -3609,7 +3609,7 @@
   },
   "ZKCUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "ZKJUSDT": {
     "extreme": false,

@@ -3592,7 +3592,7 @@
     "high": false
   },
   "ZETAUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "ZHIPUUSDT": {

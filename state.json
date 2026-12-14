@@ -3088,7 +3088,7 @@
     "high": false
   },
   "TAIKOUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "TAKEUSDT": {

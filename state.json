@@ -348,7 +348,7 @@
     "high": false
   },
   "ARTYUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "ARUSDT": {
@@ -1116,7 +1116,7 @@
     "high": false
   },
   "EIDOUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "EIGENUSDT": {
@@ -1200,23 +1200,23 @@
     "high": false
   },
   "EWJUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "EWTUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "EWYUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "EWZSUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "EWZUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "FARTCOINUSDT": {
@@ -1696,7 +1696,7 @@
     "high": false
   },
   "IWMUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "JASMYUSDT": {
@@ -2100,7 +2100,7 @@
     "high": false
   },
   "MRKUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "MRNAUSDT": {
@@ -2680,7 +2680,7 @@
     "high": false
   },
   "RKLBUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "RLCUSDT": {
@@ -2932,7 +2932,7 @@
     "high": false
   },
   "SOXXUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SPACEUSDT": {
@@ -2996,7 +2996,7 @@
     "high": false
   },
   "STMUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STMXUSDT": {
@@ -3020,7 +3020,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STRKUSDT": {

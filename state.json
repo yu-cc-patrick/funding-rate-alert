@@ -336,7 +336,7 @@
     "high": false
   },
   "ARKUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "ARMUSDT": {
@@ -348,7 +348,7 @@
     "high": false
   },
   "ARTYUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "ARUSDT": {
@@ -1100,7 +1100,7 @@
     "high": false
   },
   "EDENUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "EDGEUSDT": {
@@ -1116,7 +1116,7 @@
     "high": false
   },
   "EIDOUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EIGENUSDT": {
@@ -1200,23 +1200,23 @@
     "high": false
   },
   "EWJUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EWTUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EWYUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EWZSUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EWZUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "FARTCOINUSDT": {
@@ -1696,7 +1696,7 @@
     "high": false
   },
   "IWMUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "JASMYUSDT": {
@@ -1917,7 +1917,7 @@
   },
   "LYNUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "LYTEUSDT": {
     "extreme": false,
@@ -2008,7 +2008,7 @@
     "high": false
   },
   "MEMEUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "MERLUSDT": {
@@ -2100,7 +2100,7 @@
     "high": false
   },
   "MRKUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "MRNAUSDT": {
@@ -2680,7 +2680,7 @@
     "high": false
   },
   "RKLBUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "RLCUSDT": {
@@ -2932,7 +2932,7 @@
     "high": false
   },
   "SOXXUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "SPACEUSDT": {
@@ -2996,7 +2996,7 @@
     "high": false
   },
   "STMUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "STMXUSDT": {
@@ -3020,7 +3020,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "STRKUSDT": {
@@ -3397,7 +3397,7 @@
   },
   "VTHOUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "VUSDT": {
     "extreme": false,

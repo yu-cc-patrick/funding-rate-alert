@@ -1319,6 +1319,10 @@
     "extreme": false,
     "high": false
   },
+  "FTNTUSDT": {
+    "extreme": false,
+    "high": false
+  },
   "FTTUSDT": {
     "extreme": false,
     "high": false
@@ -1448,8 +1452,8 @@
     "high": false
   },
   "GUAUSDT": {
-    "extreme": false,
-    "high": false
+    "extreme": true,
+    "high": true
   },
   "GUNUSDT": {
     "extreme": false,
@@ -1695,6 +1699,10 @@
     "extreme": false,
     "high": false
   },
+  "IVVUSDT": {
+    "extreme": false,
+    "high": false
+  },
   "IWMUSDT": {
     "extreme": false,
     "high": false
@@ -1916,8 +1924,8 @@
     "high": false
   },
   "LYNUSDT": {
-    "extreme": false,
-    "high": true
+    "extreme": true,
+    "high": false
   },
   "LYTEUSDT": {
     "extreme": false,
@@ -2619,6 +2627,10 @@
     "extreme": false,
     "high": false
   },
+  "RBLXUSDT": {
+    "extreme": false,
+    "high": false
+  },
   "RDDTUSDT": {
     "extreme": false,
     "high": false
@@ -3088,7 +3100,7 @@
     "high": false
   },
   "TAIKOUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "TAKEUSDT": {
@@ -3397,7 +3409,7 @@
   },
   "VTHOUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "VUSDT": {
     "extreme": false,

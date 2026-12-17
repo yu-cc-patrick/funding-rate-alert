@@ -880,7 +880,7 @@
     "high": false
   },
   "CRMUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "CROSSUSDT": {
@@ -3032,7 +3032,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STRKUSDT": {

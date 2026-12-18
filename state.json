@@ -1452,7 +1452,7 @@
     "high": false
   },
   "GUAUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "GUNUSDT": {
@@ -1928,8 +1928,8 @@
     "high": false
   },
   "LYNUSDT": {
-    "extreme": true,
-    "high": true
+    "extreme": false,
+    "high": false
   },
   "LYTEUSDT": {
     "extreme": false,
@@ -2249,7 +2249,7 @@
   },
   "NOTUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "NOWUSDT": {
     "extreme": false,

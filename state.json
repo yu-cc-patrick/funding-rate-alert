@@ -1113,7 +1113,7 @@
   },
   "EGLDUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "EIDOUSDT": {
     "extreme": false,
@@ -2393,7 +2393,7 @@
   },
   "OUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "OXTUSDT": {
     "extreme": false,

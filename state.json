@@ -1113,7 +1113,7 @@
   },
   "EGLDUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "EIDOUSDT": {
     "extreme": false,

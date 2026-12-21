@@ -1641,7 +1641,7 @@
   },
   "INITUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "INJUSDT": {
     "extreme": false,
@@ -1760,8 +1760,8 @@
     "high": false
   },
   "KATUSDT": {
-    "extreme": false,
-    "high": true
+    "extreme": true,
+    "high": false
   },
   "KAVAUSDT": {
     "extreme": false,
@@ -3036,7 +3036,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STRKUSDT": {
@@ -3412,7 +3412,7 @@
     "high": false
   },
   "VSTUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "VTHOUSDT": {

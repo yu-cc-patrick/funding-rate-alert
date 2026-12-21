@@ -420,7 +420,7 @@
     "high": false
   },
   "AVGOUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "AVNTUSDT": {
@@ -1100,7 +1100,7 @@
     "high": false
   },
   "EDENUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "EDGEUSDT": {
@@ -1356,7 +1356,7 @@
     "high": false
   },
   "GDXUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "GENIUSUSDT": {
@@ -2592,7 +2592,7 @@
     "high": false
   },
   "QQQUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "QTUMUSDT": {
@@ -2876,7 +2876,7 @@
     "high": false
   },
   "SMHUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SMRUSDT": {
@@ -3036,7 +3036,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STRKUSDT": {
@@ -3516,7 +3516,7 @@
     "high": false
   },
   "XLEUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "XLMUSDT": {

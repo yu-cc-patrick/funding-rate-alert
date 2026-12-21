@@ -1761,7 +1761,7 @@
   },
   "KATUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "KAVAUSDT": {
     "extreme": false,

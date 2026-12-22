@@ -1992,7 +1992,7 @@
     "high": false
   },
   "MDTUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "MEDIATEKUSDT": {
@@ -3036,7 +3036,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STRKUSDT": {
@@ -3048,7 +3048,7 @@
     "high": false
   },
   "STXXUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SUIUSDT": {

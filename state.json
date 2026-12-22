@@ -597,7 +597,7 @@
   },
   "BMTUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "BNBUSDT": {
     "extreme": false,
@@ -1445,7 +1445,7 @@
   },
   "GTCUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "GTLBUSDT": {
     "extreme": false,
@@ -2060,7 +2060,7 @@
     "high": false
   },
   "MIRAUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "MITOUSDT": {

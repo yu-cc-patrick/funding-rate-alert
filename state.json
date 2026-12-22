@@ -597,7 +597,7 @@
   },
   "BMTUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "BNBUSDT": {
     "extreme": false,
@@ -1445,7 +1445,7 @@
   },
   "GTCUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "GTLBUSDT": {
     "extreme": false,
@@ -1641,7 +1641,7 @@
   },
   "INITUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "INJUSDT": {
     "extreme": false,
@@ -3036,7 +3036,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "STRKUSDT": {
@@ -3412,7 +3412,7 @@
     "high": false
   },
   "VSTUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "VTHOUSDT": {

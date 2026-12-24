@@ -1024,7 +1024,7 @@
     "high": false
   },
   "DIAUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "DISUSDT": {
@@ -1760,7 +1760,7 @@
     "high": false
   },
   "KATUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "KAVAUSDT": {

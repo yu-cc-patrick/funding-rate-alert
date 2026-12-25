@@ -500,7 +500,7 @@
     "high": false
   },
   "BARDUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "BASEDUSDT": {
@@ -685,7 +685,7 @@
   },
   "BTWUSDT": {
     "extreme": true,
-    "high": true
+    "high": false
   },
   "BULLAUSDT": {
     "extreme": false,
@@ -2060,7 +2060,7 @@
     "high": false
   },
   "MIRAUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "MITOUSDT": {
@@ -2529,7 +2529,7 @@
   },
   "POWRUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "PREDICTUSDT": {
     "extreme": false,

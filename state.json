@@ -1092,8 +1092,8 @@
     "high": false
   },
   "DYMUSDT": {
-    "extreme": false,
-    "high": true
+    "extreme": true,
+    "high": false
   },
   "EBAYUSDT": {
     "extreme": false,

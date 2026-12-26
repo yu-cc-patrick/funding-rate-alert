@@ -2041,7 +2041,7 @@
   },
   "MEUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "MEWUSDT": {
     "extreme": false,
@@ -2100,7 +2100,7 @@
     "high": false
   },
   "MOVEUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "MOVRUSDT": {
@@ -3453,7 +3453,7 @@
   },
   "WETUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "WIFUSDT": {
     "extreme": false,

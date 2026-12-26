@@ -1093,7 +1093,7 @@
   },
   "DYMUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "EBAYUSDT": {
     "extreme": false,
@@ -1812,7 +1812,7 @@
     "high": false
   },
   "KORUUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "KOUSDT": {
@@ -2041,7 +2041,7 @@
   },
   "MEUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "MEWUSDT": {
     "extreme": false,
@@ -2272,11 +2272,11 @@
     "high": false
   },
   "NVDLUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "NVDUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "NVOUSDT": {
@@ -2828,7 +2828,7 @@
     "high": false
   },
   "SKDDUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SKHYNIXUSDT": {
@@ -2848,7 +2848,7 @@
     "high": false
   },
   "SKUUUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SKYAIUSDT": {
@@ -2940,11 +2940,11 @@
     "high": false
   },
   "SOXLUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SOXSUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SOXXUSDT": {
@@ -3453,7 +3453,7 @@
   },
   "WETUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "WIFUSDT": {
     "extreme": false,

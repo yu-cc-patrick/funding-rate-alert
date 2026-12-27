@@ -1364,7 +1364,7 @@
     "high": false
   },
   "GEVUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "GHSTUSDT": {
@@ -1625,7 +1625,7 @@
   },
   "IDUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "IGVUSDT": {
     "extreme": false,
@@ -2148,7 +2148,7 @@
     "high": false
   },
   "MUUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "MUUUSDT": {
@@ -3036,7 +3036,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STRKUSDT": {

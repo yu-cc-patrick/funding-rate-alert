@@ -556,7 +556,7 @@
     "high": false
   },
   "BIGTIMEUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "BILLUSDT": {
@@ -1625,7 +1625,7 @@
   },
   "IDUSDT": {
     "extreme": false,
-    "high": false
+    "high": true
   },
   "IGVUSDT": {
     "extreme": false,

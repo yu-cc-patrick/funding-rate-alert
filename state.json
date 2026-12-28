@@ -1364,7 +1364,7 @@
     "high": false
   },
   "GEVUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "GHSTUSDT": {
@@ -2100,7 +2100,7 @@
     "high": false
   },
   "MOVEUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "MOVRUSDT": {
@@ -2148,7 +2148,7 @@
     "high": false
   },
   "MUUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "MUUUSDT": {
@@ -2756,11 +2756,11 @@
     "high": false
   },
   "SAMSUNGEMUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SAMSUNGUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "SANDUSDT": {

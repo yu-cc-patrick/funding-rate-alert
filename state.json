@@ -1072,7 +1072,7 @@
     "high": false
   },
   "DRAMUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "DRIFTUSDT": {
@@ -3036,7 +3036,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "STRKUSDT": {

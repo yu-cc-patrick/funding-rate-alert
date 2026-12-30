@@ -556,7 +556,7 @@
     "high": false
   },
   "BIGTIMEUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "BILLUSDT": {
@@ -1072,7 +1072,7 @@
     "high": false
   },
   "DRAMUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "DRIFTUSDT": {
@@ -1305,7 +1305,7 @@
   },
   "FRAXUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "FRHCUSDT": {
     "extreme": false,
@@ -1941,7 +1941,7 @@
   },
   "MAGMAUSDT": {
     "extreme": false,
-    "high": true
+    "high": false
   },
   "MANAUSDT": {
     "extreme": false,
@@ -3036,7 +3036,7 @@
     "high": false
   },
   "STRCUSDT": {
-    "extreme": false,
+    "extreme": true,
     "high": false
   },
   "STRKUSDT": {

@@ -1024,7 +1024,7 @@
     "high": false
   },
   "DIAUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "DISUSDT": {
@@ -1604,7 +1604,7 @@
     "high": false
   },
   "ICNTUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "ICPUSDT": {
@@ -2392,7 +2392,7 @@
     "high": false
   },
   "OUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "OXTUSDT": {

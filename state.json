@@ -684,7 +684,7 @@
     "high": false
   },
   "BTWUSDT": {
-    "extreme": true,
+    "extreme": false,
     "high": false
   },
   "BULLAUSDT": {
